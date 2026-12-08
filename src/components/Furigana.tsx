@@ -1,4 +1,5 @@
 import { createContext, useContext } from 'react';
+import { ensureFurigana } from '../lib/furiganaFallback';
 import { parseRubyText } from '../lib/grading';
 import type { RubyText } from '../types/book';
 
@@ -21,7 +22,7 @@ interface FuriganaProps {
 export function Furigana({ text, show, className = '' }: FuriganaProps) {
   const globalShow = useShowFurigana();
   const visible = show ?? globalShow;
-  const tokens = parseRubyText(text);
+  const tokens = parseRubyText(ensureFurigana(text));
 
   return (
     <span

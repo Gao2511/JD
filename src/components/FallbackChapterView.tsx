@@ -14,6 +14,7 @@ import { GlobalWorkerOptions, getDocument, type PDFDocumentProxy } from 'pdfjs-d
 import pdfWorkerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url';
 import type { TocChapter } from '../types/book';
 import { AudioPlayer } from './AudioPlayer';
+import { Furigana } from './Furigana';
 
 GlobalWorkerOptions.workerSrc = pdfWorkerUrl;
 
@@ -200,7 +201,7 @@ export function FallbackChapterView({
                 Xem trang sách gốc (PDF + Đáp án + Audio)
               </span>
               <span className="font-ja text-sm font-semibold text-[var(--color-brand-primary)]">
-                {tocChapter.titleJa}
+                <Furigana text={tocChapter.titleJa} />
               </span>
             </div>
             <h1 className="mt-1 text-2xl font-bold text-[var(--color-ink-primary)] sm:text-[1.75rem]">
@@ -260,9 +261,9 @@ export function FallbackChapterView({
             <div>
               <h2 className="text-base font-bold text-[var(--color-ink-primary)]">
                 <span className="font-ja mr-2 text-[var(--color-brand-primary)]">
-                  {currentSection.titleJa}
+                  <Furigana text={currentSection.titleJa} />
                 </span>
-                {currentSection.titleVi}
+                <Furigana text={currentSection.titleVi} />
               </h2>
             </div>
             {currentSection.bookPage && (
@@ -283,7 +284,7 @@ export function FallbackChapterView({
                     {ref.number}
                   </span>
                   <span className="font-ja text-[var(--color-ink-primary)]">
-                    {ref.pattern}
+                    <Furigana text={ref.pattern} />
                   </span>
                 </li>
               ))}
@@ -332,7 +333,7 @@ export function FallbackChapterView({
                 onClick={() => setTab('answer')}
                 className={`inline-flex min-h-[40px] items-center gap-2 rounded-[var(--radius-md)] border px-3.5 py-2 text-sm font-semibold transition-colors cursor-pointer ${
                   tab === 'answer'
-                    ? 'border-[var(--color-grammar-ink)] bg-[var(--color-grammar-ink)] text-white'
+                    ? 'border-[var(--color-grammar-ink)] bg-[var(--color-grammar-ink)] text-[var(--color-ink-inverse)]'
                     : 'border-[var(--color-grammar-border)] bg-[var(--color-grammar-bg)] text-[var(--color-grammar-ink)] hover:bg-[var(--color-grammar-border)]/30'
                 }`}
               >
@@ -408,7 +409,7 @@ export function FallbackChapterView({
                 onClick={() => setPageNum(p)}
                 className={`min-h-[30px] min-w-[32px] rounded-[var(--radius-sm)] px-2 text-xs font-medium font-mono-num transition-colors cursor-pointer ${
                   p === pageNum
-                    ? 'bg-[var(--color-brand-primary)] text-white'
+                    ? 'bg-[var(--color-brand-primary)] text-[var(--color-ink-inverse)]'
                     : 'bg-[var(--color-bg-subtle)] text-[var(--color-ink-secondary)] hover:bg-[var(--color-border-default)]'
                 }`}
               >

@@ -9,6 +9,7 @@ import {
   X,
 } from 'lucide-react';
 import type { TocChapter } from '../types/book';
+import { Furigana } from './Furigana';
 
 interface SidebarProps {
   toc: TocChapter[];
@@ -119,7 +120,7 @@ export function Sidebar({
                   )}
                 </div>
                 <div className="truncate font-ja text-xs text-[var(--color-ink-secondary)]">
-                  {ch.titleJa.replace(/^第\d+課\s*/, '')}
+                  <Furigana text={ch.titleJa.replace(/^第\d+課\s*/, '')} />
                 </div>
               </div>
 
@@ -145,24 +146,26 @@ export function Sidebar({
                         aria-current={isActive ? 'page' : undefined}
                         className={`flex w-full min-h-[36px] items-center justify-between gap-2 rounded-[var(--radius-sm)] px-2.5 py-1.5 text-left text-xs transition-colors cursor-pointer ${
                           isActive
-                            ? 'bg-[var(--color-brand-primary)] font-semibold text-white'
+                            ? 'bg-[var(--color-brand-primary)] font-semibold text-[var(--color-ink-inverse)]'
                             : 'text-[var(--color-ink-primary)] hover:bg-[var(--color-bg-surface)]'
                         }`}
                       >
                         <span className="truncate">
-                          <span className="font-ja font-semibold">{sec.code}</span>
+                          <span className="font-ja font-semibold">
+                            <Furigana text={sec.code} />
+                          </span>
                           <span
                             className={`ml-1.5 ${
-                              isActive ? 'text-white/90' : 'text-[var(--color-ink-secondary)]'
+                              isActive ? 'text-[var(--color-ink-inverse)]/85' : 'text-[var(--color-ink-secondary)]'
                             }`}
                           >
-                            {sec.titleVi}
+                            <Furigana text={sec.titleVi} />
                           </span>
                         </span>
                         {isDone && (
                           <CheckCircle2
                             className={`h-3.5 w-3.5 shrink-0 ${
-                              isActive ? 'text-white' : 'text-[var(--color-success)]'
+                              isActive ? 'text-[var(--color-ink-inverse)]' : 'text-[var(--color-success)]'
                             }`}
                             aria-hidden="true"
                           />
@@ -183,7 +186,7 @@ export function Sidebar({
     <div className="flex h-full flex-col bg-[var(--color-bg-subtle)]">
       <div className="flex h-14 shrink-0 items-center justify-between border-b border-[var(--color-border-default)] px-4">
         <div className="flex items-center gap-2">
-          <span className="inline-flex h-8 w-8 items-center justify-center rounded-[var(--radius-md)] bg-[var(--color-brand-primary)] text-white">
+          <span className="inline-flex h-8 w-8 items-center justify-center rounded-[var(--radius-md)] bg-[var(--color-brand-primary)] text-[var(--color-ink-inverse)]">
             <BookOpen className="h-4 w-4" aria-hidden="true" />
           </span>
           <div className="leading-tight">

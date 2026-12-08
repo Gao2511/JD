@@ -4,6 +4,7 @@ import type {
   RubyText,
   TranslationSource,
 } from '../types/book';
+import { ensureFurigana } from './furiganaFallback';
 
 export interface RubyToken {
   base: string;
@@ -65,8 +66,9 @@ export function stripRubyAnnotations(input: RubyText): string {
  * as `base(reading)` when `showFurigana` is true, or plain script when false.
  */
 export function formatRubyInline(input: RubyText, showFurigana: boolean): string {
-  if (!showFurigana) return stripRubyAnnotations(input);
-  return parseRubyText(input)
+  const enriched = ensureFurigana(input);
+  if (!showFurigana) return stripRubyAnnotations(enriched);
+  return parseRubyText(enriched)
     .map((t) => (t.reading ? `${t.base}(${t.reading})` : t.base))
     .join('');
 }

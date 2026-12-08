@@ -67,7 +67,7 @@ function GrammarPointCard({
       {/* Pattern Header */}
       <div className="rounded-[var(--radius-md)] border border-[var(--color-grammar-border)] bg-[var(--color-grammar-bg)] p-4">
         <div className="flex items-start gap-3">
-          <span className="font-ja inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[var(--color-grammar-ink)] text-base font-bold text-white">
+          <span className="font-ja inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[var(--color-grammar-ink)] text-base font-bold text-[var(--color-ink-inverse)]">
             {gp.number}
           </span>
           <div className="min-w-0 flex-1">
@@ -75,7 +75,7 @@ function GrammarPointCard({
               <Furigana text={gp.pattern} />
             </h3>
             <p className="mt-0.5 text-sm font-medium text-[var(--color-grammar-ink)]">
-              {gp.meaningVi}
+              <Furigana text={gp.meaningVi} />
             </p>
           </div>
         </div>
@@ -146,7 +146,9 @@ function GrammarPointCard({
       {gp.explanationVi.length > 0 && (
         <div className="space-y-2 text-sm text-[var(--color-ink-primary)]">
           {gp.explanationVi.map((para, i) => (
-            <p key={i}>{para}</p>
+            <p key={i}>
+              <Furigana text={para} />
+            </p>
           ))}
         </div>
       )}
@@ -155,7 +157,7 @@ function GrammarPointCard({
       {gp.examples.length > 0 && (
         <div className="space-y-2">
           <h4 className="text-xs font-bold uppercase tracking-wide text-[var(--color-ink-secondary)]">
-            Ví dụ (例文)
+            Ví dụ (<Furigana text="例文" />)
           </h4>
           <ul className="divide-y divide-[var(--color-border-default)] rounded-[var(--radius-md)] border border-[var(--color-border-default)] bg-[var(--color-bg-canvas)]">
             {gp.examples.map((ex, i) => (
@@ -182,7 +184,9 @@ function GrammarPointCard({
           </div>
           <ul className="list-disc space-y-1 pl-4 text-[var(--color-ink-primary)]">
             {gp.notesVi.map((note, i) => (
-              <li key={i}>{note}</li>
+              <li key={i}>
+                <Furigana text={note} />
+              </li>
             ))}
           </ul>
         </div>
@@ -211,7 +215,7 @@ function SupplementCard({ sup }: { sup: SupplementSection }) {
   return (
     <section className="space-y-3 rounded-[var(--radius-lg)] border border-[var(--color-grammar-border)] bg-[var(--color-grammar-bg)]/40 p-5">
       <div className="flex items-baseline gap-2">
-        <span className="font-ja rounded-[var(--radius-sm)] bg-[var(--color-grammar-ink)] px-2 py-0.5 text-xs font-bold text-white">
+        <span className="font-ja rounded-[var(--radius-sm)] bg-[var(--color-grammar-ink)] px-2 py-0.5 text-xs font-bold text-[var(--color-ink-inverse)]">
           <Furigana text={sup.titleJa} />
         </span>
         <h3 className="text-lg font-bold text-[var(--color-ink-primary)]">
@@ -221,7 +225,7 @@ function SupplementCard({ sup }: { sup: SupplementSection }) {
 
       {sup.paragraphsVi?.map((p, i) => (
         <p key={i} className="text-sm text-[var(--color-ink-primary)]">
-          {p}
+          <Furigana text={p} />
         </p>
       ))}
 
@@ -232,7 +236,7 @@ function SupplementCard({ sup }: { sup: SupplementSection }) {
               {(item.headingJa || item.headingVi) && (
                 <div className="font-semibold text-[var(--color-brand-primary)]">
                   {item.headingJa && <Furigana text={item.headingJa} className="mr-2" />}
-                  {item.headingVi}
+                  {item.headingVi && <Furigana text={item.headingVi} />}
                 </div>
               )}
               {item.contentJa && (
@@ -240,7 +244,9 @@ function SupplementCard({ sup }: { sup: SupplementSection }) {
                   <Furigana text={item.contentJa} />
                 </div>
               )}
-              <p className="text-[var(--color-ink-secondary)]">{item.contentVi}</p>
+              <p className="text-[var(--color-ink-secondary)]">
+                <Furigana text={item.contentVi} />
+              </p>
             </li>
           ))}
         </ul>
@@ -253,7 +259,7 @@ function SupplementCard({ sup }: { sup: SupplementSection }) {
               <tr className="border-b border-[var(--color-border-default)] bg-[var(--color-bg-subtle)] text-xs font-semibold text-[var(--color-ink-secondary)]">
                 {sup.table.headers.map((h, i) => (
                   <th key={i} className="px-3 py-2">
-                    {h}
+                    <Furigana text={h} />
                   </th>
                 ))}
               </tr>
@@ -309,7 +315,7 @@ function PartView({
       {/* Goals & Key Patterns (目標 & 文型) */}
       <section className="rounded-[var(--radius-lg)] border border-[var(--color-brand-primary-border)] bg-[var(--color-bg-surface)] p-5 shadow-[var(--shadow-sm)]">
         <div className="flex flex-wrap items-baseline gap-2.5">
-          <span className="rounded-[var(--radius-sm)] bg-[var(--color-brand-primary)] px-2.5 py-0.5 text-sm font-bold text-white font-mono-num">
+          <span className="rounded-[var(--radius-sm)] bg-[var(--color-brand-primary)] px-2.5 py-0.5 text-sm font-bold text-[var(--color-ink-inverse)] font-mono-num">
             {part.code}
           </span>
           <h2 className="text-xl font-bold text-[var(--color-ink-primary)] sm:text-2xl">
@@ -323,11 +329,13 @@ function PartView({
             <div className="rounded-[var(--radius-md)] bg-[var(--color-brand-primary-soft)]/60 p-4">
               <div className="mb-2 flex items-center gap-1.5 text-xs font-bold uppercase tracking-wide text-[var(--color-brand-primary)]">
                 <Target className="h-4 w-4" aria-hidden="true" />
-                目標 — Mục tiêu bài học
+                <Furigana text="目標" /> — Mục tiêu bài học
               </div>
               <ul className="list-disc space-y-1 pl-4 text-sm text-[var(--color-ink-primary)]">
                 {part.goalsVi.map((g, i) => (
-                  <li key={i}>{g}</li>
+                  <li key={i}>
+                    <Furigana text={g} />
+                  </li>
                 ))}
               </ul>
             </div>
@@ -337,7 +345,7 @@ function PartView({
             <div className="rounded-[var(--radius-md)] border border-[var(--color-grammar-border)] bg-[var(--color-grammar-bg)]/60 p-4">
               <div className="mb-2 flex items-center gap-1.5 text-xs font-bold uppercase tracking-wide text-[var(--color-grammar-ink)]">
                 <BookOpen className="h-4 w-4" aria-hidden="true" />
-                文型 — Mẫu câu chính
+                <Furigana text="文型" /> — Mẫu câu chính
               </div>
               <ul className="space-y-1.5 text-sm">
                 {part.keyPatterns.map((kp, i) => (
@@ -369,7 +377,9 @@ function PartView({
       {part.grammarPoints.length > 0 && (
         <section className="space-y-5">
           <h3 className="text-lg font-bold text-[var(--color-ink-primary)]">
-            <span className="font-ja mr-2 text-[var(--color-brand-primary)]">文型</span>
+            <span className="font-ja mr-2 text-[var(--color-brand-primary)]">
+              <Furigana text="文型" />
+            </span>
             Ngữ pháp trọng tâm
           </h3>
           {part.grammarPoints.map((gp) => (
@@ -398,7 +408,9 @@ function PartView({
       {part.basicExercises.length > 0 && (
         <section className="space-y-4">
           <h3 className="text-lg font-bold text-[var(--color-ink-primary)]">
-            <span className="font-ja mr-2 text-[var(--color-brand-primary)]">基本練習</span>
+            <span className="font-ja mr-2 text-[var(--color-brand-primary)]">
+              <Furigana text="基本練習" />
+            </span>
             Luyện tập căn bản
           </h3>
           {part.basicExercises.map((ex) => (
@@ -598,7 +610,9 @@ export function ChapterView({
                       : 'border-[var(--color-border-default)] bg-[var(--color-bg-canvas)] text-[var(--color-ink-primary)] hover:bg-[var(--color-bg-subtle)]'
                 }`}
               >
-                <span className="font-ja">{sec.code}</span>
+                <span className="font-ja">
+                  <Furigana text={sec.code} />
+                </span>
                 {done && !active && (
                   <CheckCircle2 className="h-3.5 w-3.5" aria-hidden="true" />
                 )}
@@ -724,7 +738,7 @@ export function ChapterView({
                 className="space-y-3 rounded-[var(--radius-lg)] border border-[var(--color-border-default)] bg-[var(--color-bg-surface)] p-4 shadow-[var(--shadow-sm)]"
               >
                 <div className="flex flex-wrap items-start gap-2.5">
-                  <span className="font-ja inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[var(--color-brand-primary)] text-sm font-bold text-white">
+                  <span className="font-ja inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[var(--color-brand-primary)] text-sm font-bold text-[var(--color-ink-inverse)]">
                     {item.number}
                   </span>
                   <div className="min-w-0 flex-1">
@@ -738,13 +752,13 @@ export function ChapterView({
                     </div>
                     {item.meaningVi && (
                       <p className="mt-1 text-sm text-[var(--color-ink-secondary)]">
-                        {item.meaningVi}
+                        <Furigana text={item.meaningVi} />
                       </p>
                     )}
                     {item.exampleJa && (
                       <p className="mt-1 text-sm text-[var(--color-ink-primary)]">
                         <span className="mr-1.5 text-xs font-semibold text-[var(--color-brand-primary)]">
-                          例:
+                          <Furigana text="例" />:
                         </span>
                         <Furigana text={item.exampleJa} />
                       </p>

@@ -36,7 +36,7 @@ function VocabListTable({
     <div className="space-y-2">
       <div className="flex items-baseline gap-2">
         <h4 className="font-ja text-base font-bold text-[var(--color-brand-primary)]">
-          {headingJa}
+          <Furigana text={headingJa} />
         </h4>
         <span className="text-sm text-[var(--color-ink-secondary)]">({headingVi})</span>
       </div>
@@ -110,7 +110,7 @@ function VocabListTable({
                         }
                       >
                         <span className={isMasked ? 'meaning-masked' : ''}>
-                          {item.meaningVi}
+                          <Furigana text={item.meaningVi} />
                         </span>
                         {item.noteVi && (
                           <span
@@ -118,18 +118,18 @@ function VocabListTable({
                               isMasked ? 'meaning-masked' : ''
                             }`}
                           >
-                            {item.noteVi}
+                            <Furigana text={item.noteVi} />
                           </span>
                         )}
                       </button>
                     ) : (
                       <div>
                         <span className="text-[var(--color-ink-primary)]">
-                          {item.meaningVi}
+                          <Furigana text={item.meaningVi} />
                         </span>
                         {item.noteVi && (
                           <span className="ml-1.5 text-xs text-[var(--color-ink-muted)]">
-                            {item.noteVi}
+                            <Furigana text={item.noteVi} />
                           </span>
                         )}
                       </div>
@@ -173,7 +173,9 @@ export function VocabTable({ vocab, learnedIds, onToggleLearned }: VocabTablePro
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <h3 className="text-lg font-bold text-[var(--color-ink-primary)]">
-            <span className="font-ja mr-2 text-[var(--color-brand-primary)]">語彙</span>
+            <span className="font-ja mr-2 text-[var(--color-brand-primary)]">
+              <Furigana text="語彙" />
+            </span>
             Từ vựng &amp; Cách diễn đạt
           </h3>
           <p className="text-sm text-[var(--color-ink-secondary)]">

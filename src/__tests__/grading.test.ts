@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { ensureFurigana } from '../lib/furiganaFallback';
 import {
   formatRubyInline,
   gradeFillBlank,
@@ -33,6 +34,24 @@ describe('RubyText parsing & Japanese normalization', () => {
     );
     expect(formatRubyInline('田中[たなか]さん', true)).toBe('田中(たなか)さん');
     expect(formatRubyInline('田中[たなか]さん', false)).toBe('田中さん');
+  });
+
+  it('adds fallback furigana to bare Kanji while preserving explicit ruby and Vietnamese text', () => {
+    expect(ensureFurigana('A: あれは 田中さんですか。(Kia là anh Tanaka phải không?)')).toBe(
+      'A: あれは 田中[たなか]さんですか。(Kia là anh Tanaka phải không?)',
+    );
+    expect(ensureFurigana('基本練習・読む練習・辞書形')).toBe(
+      '基本練習[きほんれんしゅう]・読[よ]む練習[れんしゅう]・辞書形[じしょけい]',
+    );
+    expect(ensureFurigana('私[わたくし]は 学生[がくせい]です。')).toBe(
+      '私[わたくし]は 学生[がくせい]です。',
+    );
+    expect(ensureFurigana('Chọn đáp án đúng bên dưới.')).toBe(
+      'Chọn đáp án đúng bên dưới.',
+    );
+    expect(formatRubyInline('田中さんは 銀行員です。', true)).toBe(
+      '田中(たなか)さんは 銀行員(ぎんこういん)です。',
+    );
   });
 
   it('normalizes full-width/half-width digits, spaces, and trailing punctuation', () => {

@@ -3,6 +3,8 @@ import {
   Database,
   Languages,
   Menu,
+  Moon,
+  Sun,
 } from 'lucide-react';
 import {
   INTRO_DATA,
@@ -25,7 +27,7 @@ import {
 import { BackupModal } from './components/BackupModal';
 import { ChapterView } from './components/ChapterView';
 import { FallbackChapterView } from './components/FallbackChapterView';
-import { FuriganaContext } from './components/Furigana';
+import { Furigana, FuriganaContext } from './components/Furigana';
 import { IntroView } from './components/IntroView';
 import { Sidebar } from './components/Sidebar';
 
@@ -69,6 +71,18 @@ export function App() {
   const [route, setRoute] = useState(() => resolveInitialRoute(progress));
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [backupOpen, setBackupOpen] = useState(false);
+  const [theme, setTheme] = useState<'light' | 'dark'>(() =>
+    typeof window !== 'undefined' &&
+    window.localStorage.getItem('gungun-n5-theme') === 'dark'
+      ? 'dark'
+      : 'light',
+  );
+
+  // Sync theme attribute and localStorage
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+    window.localStorage.setItem('gungun-n5-theme', theme);
+  }, [theme]);
 
   // Persist progress directly to localStorage on every update
   useEffect(() => {
@@ -177,7 +191,7 @@ export function App() {
                 </span>
                 <span className="mx-1.5 text-[var(--color-ink-muted)]">/</span>
                 <span className="font-ja font-medium text-[var(--color-ink-primary)]">
-                  {activeTocSection.code}
+                  <Furigana text={activeTocSection.code} />
                 </span>
               </div>
             </div>
@@ -218,6 +232,44 @@ export function App() {
                 <Languages className="h-3.5 w-3.5" aria-hidden="true" />
                 <span className="font-ja">ふりがな:</span>
                 <span>{progress.showFurigana ? 'Bật' : 'Tắt'}</span>
+              </button>
+
+              {/* Light / Dark Theme Toggle */}
+              <button
+                type="button"
+                onClick={() =>
+                  setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))
+                }
+                aria-pressed={theme === 'dark'}
+                aria-label={
+                  theme === 'dark'
+                    ? 'Chuyển sang nền sáng'
+                    : 'Chuyển sang nền tối'
+                }
+                title={
+                  theme === 'dark'
+                    ? 'Chuyển sang nền sáng'
+                    : 'Chuyển sang nền tối dịu mắt'
+                }
+                className="inline-flex min-h-[38px] items-center gap-1.5 rounded-[var(--radius-md)] border border-[var(--color-border-strong)] bg-[var(--color-bg-surface)] px-3 py-1.5 text-xs font-semibold text-[var(--color-ink-primary)] transition-colors hover:bg-[var(--color-bg-subtle)] cursor-pointer"
+              >
+                {theme === 'dark' ? (
+                  <>
+                    <Sun
+                      className="h-3.5 w-3.5 text-[var(--color-grammar-ink)]"
+                      aria-hidden="true"
+                    />
+                    <span className="hidden sm:inline">Sáng</span>
+                  </>
+                ) : (
+                  <>
+                    <Moon
+                      className="h-3.5 w-3.5 text-[var(--color-brand-primary)]"
+                      aria-hidden="true"
+                    />
+                    <span className="hidden sm:inline">Tối</span>
+                  </>
+                )}
               </button>
 
               {/* Backup / Restore JSON */}

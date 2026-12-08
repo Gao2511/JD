@@ -36,7 +36,7 @@ export function KanjiSection({
         <div>
           <h2 className="text-2xl font-bold text-[var(--color-ink-primary)]">
             <span className="font-ja mr-2 text-[var(--color-brand-primary)]">
-              {section.titleJa}
+              <Furigana text={section.titleJa} />
             </span>
             {section.titleVi}
           </h2>
@@ -90,7 +90,7 @@ export function KanjiSection({
                             Hán Việt: {entry.hanViet}
                           </span>
                           <p className="mt-1 text-sm font-semibold text-[var(--color-ink-primary)]">
-                            {entry.meaningVi}
+                            <Furigana text={entry.meaningVi} />
                           </p>
                         </div>
 
@@ -154,7 +154,7 @@ export function KanjiSection({
 
                   {entry.mnemonicVi && (
                     <p className="mt-2.5 text-xs text-[var(--color-ink-secondary)]">
-                      {entry.mnemonicVi}
+                      <Furigana text={entry.mnemonicVi} />
                     </p>
                   )}
 
@@ -179,7 +179,7 @@ export function KanjiSection({
                               </span>
                             </div>
                             <span className="text-xs text-[var(--color-ink-secondary)]">
-                              {ex.meaningVi}
+                              <Furigana text={ex.meaningVi} />
                             </span>
                           </li>
                         ))}

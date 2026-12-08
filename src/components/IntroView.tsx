@@ -20,14 +20,16 @@ function SubsectionCard({ sub }: { sub: IntroSubsection }) {
         </h3>
         {sub.titleJa && (
           <p className="font-ja text-sm text-[var(--color-ink-secondary)]">
-            {sub.titleJa}
+            <Furigana text={sub.titleJa} />
           </p>
         )}
       </div>
 
       <div className="space-y-2 text-[var(--color-ink-primary)]">
         {sub.paragraphsVi.map((para, idx) => (
-          <p key={idx}>{para}</p>
+          <p key={idx}>
+            <Furigana text={para} />
+          </p>
         ))}
       </div>
 
@@ -38,13 +40,15 @@ function SubsectionCard({ sub }: { sub: IntroSubsection }) {
               <div className="flex flex-wrap items-baseline gap-2">
                 {bp.label && (
                   <span className="font-semibold text-[var(--color-brand-primary)]">
-                    {bp.label}:
+                    <Furigana text={bp.label} />:
                   </span>
                 )}
                 {bp.ja && <Furigana text={bp.ja} className="text-base font-medium" />}
                 {bp.pitch && <PitchAccent segments={bp.pitch} className="text-base" />}
               </div>
-              <p className="text-[var(--color-ink-secondary)]">{bp.vi}</p>
+              <p className="text-[var(--color-ink-secondary)]">
+                <Furigana text={bp.vi} />
+              </p>
             </li>
           ))}
         </ul>
@@ -57,7 +61,7 @@ function SubsectionCard({ sub }: { sub: IntroSubsection }) {
               <tr className="border-b border-[var(--color-border-default)] bg-[var(--color-bg-subtle)] text-xs font-semibold text-[var(--color-ink-secondary)]">
                 {sub.table.headers.map((h, i) => (
                   <th key={i} className="px-3 py-2">
-                    {h}
+                    <Furigana text={h} />
                   </th>
                 ))}
               </tr>
@@ -135,7 +139,7 @@ export function IntroView({
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
             <p className="font-ja text-sm font-semibold text-[var(--color-brand-primary)]">
-              {data.titleJa}
+              <Furigana text={data.titleJa} />
             </p>
             <h1 className="mt-0.5 text-2xl font-bold text-[var(--color-ink-primary)] sm:text-[1.75rem]">
               {data.titleVi}

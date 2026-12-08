@@ -125,7 +125,7 @@ export function BackupModal({
           <button
             type="button"
             onClick={handleDownload}
-            className="inline-flex min-h-[44px] flex-1 items-center justify-center gap-2 rounded-[var(--radius-md)] bg-[var(--color-brand-primary)] px-4 py-2 text-sm font-semibold text-white hover:bg-[var(--color-brand-primary-hover)] cursor-pointer"
+            className="inline-flex min-h-[44px] flex-1 items-center justify-center gap-2 rounded-[var(--radius-md)] bg-[var(--color-brand-primary)] px-4 py-2 text-sm font-semibold text-[var(--color-ink-inverse)] hover:bg-[var(--color-brand-primary-hover)] cursor-pointer"
           >
             <Download className="h-4 w-4" aria-hidden="true" />
             Xuất JSON sao lưu

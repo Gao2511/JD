@@ -53,6 +53,57 @@
   --shadow-md: 0 6px 20px rgba(28, 36, 30, 0.08);
 }
 
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Brand & Accent — Soft Matcha Dark (WCAG AA >= 4.5:1) */
+  --color-brand-primary: #58c66d;
+  --color-brand-primary-hover: #6cd480;
+  --color-brand-primary-soft: #1a2e20;
+  --color-brand-primary-border: #2f5939;
+  --color-brand-accent: #58c66d;
+
+  /* Surfaces & Borders — Low-Glare Matcha Slate */
+  --color-bg-canvas: #121714;
+  --color-bg-surface: #1a211d;
+  --color-bg-subtle: #222b26;
+  --color-bg-elevated: #242e28;
+  --color-border-default: #2e3a33;
+  --color-border-strong: #435349;
+
+  /* Ink */
+  --color-ink-primary: #e8efe9;
+  --color-ink-secondary: #b4c2b8;
+  --color-ink-muted: #88998d;
+  --color-ink-inverse: #0e1610;
+
+  /* Textbook Semantic Callouts & Feedback */
+  --color-grammar-bg: #292316;
+  --color-grammar-border: #6e5826;
+  --color-grammar-ink: #f0c254;
+  --color-kanji-bg: #1b242c;
+  --color-kanji-border: #334656;
+  --color-success: #58c66d;
+  --color-success-bg: #16291c;
+  --color-success-border: #2f603d;
+  --color-error: #f28b8f;
+  --color-error-bg: #2f191b;
+  --color-error-border: #6e3539;
+  --color-assist-bg: #1a2636;
+  --color-assist-ink: #8ec0f7;
+  --color-assist-border: #2f4b6e;
+  --color-pitch-line: #f27979;
+  --color-focus-ring: #58c66d;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.45);
+}
+
+/* Soften white paper illustration frames in dark mode so black strokes stay crisp without glare */
+:root[data-theme="dark"] .bg-white {
+  background-color: #f2f1eb;
+}
+
 html {
   font-size: 16px;
   scroll-behavior: smooth;

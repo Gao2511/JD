@@ -87,7 +87,7 @@ function FeedbackCard({
         )}
       </div>
 
-      <div className="mt-2.5 space-y-2 border-t border-black/10 pt-2.5">
+      <div className="mt-2.5 space-y-2 border-t border-[var(--color-border-default)] pt-2.5">
         <div>
           <span className="text-xs font-semibold uppercase tracking-wide text-[var(--color-ink-secondary)]">
             Đáp án chuẩn:
@@ -102,7 +102,7 @@ function FeedbackCard({
             Dịch nghĩa:
           </span>
           <span className="text-[var(--color-ink-primary)]">
-            {question.translationVi}
+            <Furigana text={question.translationVi} />
           </span>
           {question.translationSource === 'assistant' && (
             <span
@@ -240,7 +240,7 @@ function QuestionCard({
             )}
             {question.promptVi && (
               <p className="text-sm text-[var(--color-ink-secondary)]">
-                {question.promptVi}
+                <Furigana text={question.promptVi} />
               </p>
             )}
           </div>
@@ -338,9 +338,13 @@ function QuestionCard({
                   htmlFor={`blank-${question.id}-${idx}`}
                   className="mb-1 block text-xs font-medium text-[var(--color-ink-secondary)]"
                 >
-                  {question.blankHints?.[idx]
-                    ? `Ô trống ${idx + 1} (${question.blankHints[idx]}):`
-                    : `Điền vào ô trống ${blankCount > 1 ? idx + 1 : ''}:`}
+                  {question.blankHints?.[idx] ? (
+                    <>
+                      Ô trống {idx + 1} (<Furigana text={question.blankHints[idx]} />):
+                    </>
+                  ) : (
+                    `Điền vào ô trống ${blankCount > 1 ? idx + 1 : ''}:`
+                  )}
                 </label>
                 <input
                   id={`blank-${question.id}-${idx}`}
@@ -395,7 +399,7 @@ function QuestionCard({
                       </div>
                       {opt.subLabelVi && (
                         <div className="text-xs text-[var(--color-ink-secondary)]">
-                          {opt.subLabelVi}
+                          <Furigana text={opt.subLabelVi} />
                         </div>
                       )}
                       {opt.image && (
@@ -433,7 +437,7 @@ function QuestionCard({
                     <Furigana text={pair.leftJa} className="text-sm font-medium" />
                     {pair.leftVi && (
                       <p className="text-xs text-[var(--color-ink-secondary)]">
-                        {pair.leftVi}
+                        <Furigana text={pair.leftVi} />
                       </p>
                     )}
                   </div>
@@ -570,7 +574,7 @@ export function ExerciseRunner({
           </div>
         )}
         <p className="text-sm text-[var(--color-ink-secondary)]">
-          {exercise.instructionVi}
+          <Furigana text={exercise.instructionVi} />
         </p>
       </div>
 
@@ -590,7 +594,7 @@ export function ExerciseRunner({
       {exercise.example && (
         <div className="rounded-[var(--radius-md)] border border-[var(--color-grammar-border)] bg-[var(--color-grammar-bg)] p-3 text-sm">
           <div className="mb-1 text-xs font-bold text-[var(--color-grammar-ink)]">
-            例 (Ví dụ mẫu)
+            <Furigana text="例" /> (Ví dụ mẫu)
           </div>
           <div className="text-[var(--color-ink-primary)]">
             <Furigana text={exercise.example.promptJa} />
@@ -599,7 +603,7 @@ export function ExerciseRunner({
           </div>
           {exercise.example.translationVi && (
             <p className="mt-1 text-xs text-[var(--color-ink-secondary)]">
-              {exercise.example.translationVi}
+              <Furigana text={exercise.example.translationVi} />
             </p>
           )}
         </div>
