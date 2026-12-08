@@ -1,0 +1,390 @@
+{
+  "pdf": "ch07",
+  "scale": 2.0,
+  "crops": [
+    {
+      "page": 3,
+      "out": "public/images/ch07/7a-sit1.png",
+      "rect": [0.075, 0.098, 0.850, 0.212]
+    },
+    {
+      "page": 4,
+      "out": "public/images/ch07/7a-ex1-1.png",
+      "rect": [0.355, 0.085, 0.120, 0.075],
+      "scale": 2.5
+    },
+    {
+      "page": 4,
+      "out": "public/images/ch07/7a-ex1-2.png",
+      "rect": [0.365, 0.175, 0.110, 0.075],
+      "scale": 2.5
+    },
+    {
+      "page": 4,
+      "out": "public/images/ch07/7a-ex1-3.png",
+      "rect": [0.365, 0.260, 0.120, 0.078],
+      "scale": 2.5
+    },
+    {
+      "page": 4,
+      "out": "public/images/ch07/7a-ex1-4.png",
+      "rect": [0.335, 0.365, 0.180, 0.068],
+      "scale": 2.5
+    },
+    {
+      "page": 4,
+      "out": "public/images/ch07/7a-ex1-5.png",
+      "rect": [0.775, 0.090, 0.135, 0.068],
+      "scale": 2.5
+    },
+    {
+      "page": 4,
+      "out": "public/images/ch07/7a-ex1-6.png",
+      "rect": [0.780, 0.188, 0.120, 0.060],
+      "scale": 2.5
+    },
+    {
+      "page": 4,
+      "out": "public/images/ch07/7a-ex1-7.png",
+      "rect": [0.768, 0.292, 0.140, 0.060],
+      "scale": 2.5
+    },
+    {
+      "page": 4,
+      "out": "public/images/ch07/7a-sit2.png",
+      "rect": [0.075, 0.495, 0.850, 0.214]
+    },
+    {
+      "page": 5,
+      "out": "public/images/ch07/7a-ex2-1.png",
+      "rect": [0.125, 0.398, 0.120, 0.060],
+      "scale": 2.5
+    },
+    {
+      "page": 5,
+      "out": "public/images/ch07/7a-ex2-2.png",
+      "rect": [0.182, 0.525, 0.225, 0.068],
+      "scale": 2.5
+    },
+    {
+      "page": 5,
+      "out": "public/images/ch07/7a-ex2-3.png",
+      "rect": [0.125, 0.728, 0.140, 0.062],
+      "scale": 2.5
+    },
+    {
+      "page": 5,
+      "out": "public/images/ch07/7a-ex2-4.png",
+      "rect": [0.145, 0.880, 0.095, 0.070],
+      "scale": 2.5
+    },
+    {
+      "page": 5,
+      "out": "public/images/ch07/7a-ex2-5.png",
+      "rect": [0.815, 0.395, 0.110, 0.060],
+      "scale": 2.5
+    },
+    {
+      "page": 5,
+      "out": "public/images/ch07/7a-ex2-6.png",
+      "rect": [0.825, 0.555, 0.100, 0.065],
+      "scale": 2.5
+    },
+    {
+      "page": 10,
+      "out": "public/images/ch07/7b-sit3.png",
+      "rect": [0.075, 0.098, 0.850, 0.212]
+    },
+    {
+      "page": 10,
+      "out": "public/images/ch07/7b-counters1.png",
+      "rect": [0.095, 0.455, 0.810, 0.452]
+    },
+    {
+      "page": 11,
+      "out": "public/images/ch07/7b-counters2.png",
+      "rect": [0.095, 0.078, 0.810, 0.412]
+    },
+    {
+      "page": 11,
+      "out": "public/images/ch07/7b-ex1-1.png",
+      "rect": [0.365, 0.855, 0.120, 0.092],
+      "scale": 2.5
+    },
+    {
+      "page": 11,
+      "out": "public/images/ch07/7b-ex1-2.png",
+      "rect": [0.815, 0.852, 0.110, 0.088],
+      "scale": 2.5
+    },
+    {
+      "page": 12,
+      "out": "public/images/ch07/7b-ex1-3.png",
+      "rect": [0.375, 0.075, 0.115, 0.065],
+      "scale": 2.5
+    },
+    {
+      "page": 12,
+      "out": "public/images/ch07/7b-ex1-4.png",
+      "rect": [0.330, 0.142, 0.190, 0.085],
+      "scale": 2.5
+    },
+    {
+      "page": 12,
+      "out": "public/images/ch07/7b-ex1-5.png",
+      "rect": [0.795, 0.075, 0.125, 0.076],
+      "scale": 2.5
+    },
+    {
+      "page": 12,
+      "out": "public/images/ch07/7b-ex1-6.png",
+      "rect": [0.750, 0.148, 0.175, 0.084],
+      "scale": 2.5
+    },
+    {
+      "page": 12,
+      "out": "public/images/ch07/7b-sit4.png",
+      "rect": [0.075, 0.278, 0.850, 0.212]
+    },
+    {
+      "page": 13,
+      "out": "public/images/ch07/7b-ex2-1.png",
+      "rect": [0.370, 0.175, 0.120, 0.080],
+      "scale": 2.5
+    },
+    {
+      "page": 13,
+      "out": "public/images/ch07/7b-ex2-2.png",
+      "rect": [0.370, 0.258, 0.120, 0.085],
+      "scale": 2.5
+    },
+    {
+      "page": 13,
+      "out": "public/images/ch07/7b-ex2-3.png",
+      "rect": [0.370, 0.348, 0.120, 0.085],
+      "scale": 2.5
+    },
+    {
+      "page": 13,
+      "out": "public/images/ch07/7b-ex2-4.png",
+      "rect": [0.808, 0.180, 0.105, 0.078],
+      "scale": 2.5
+    },
+    {
+      "page": 13,
+      "out": "public/images/ch07/7b-ex2-5.png",
+      "rect": [0.808, 0.262, 0.105, 0.078],
+      "scale": 2.5
+    },
+    {
+      "page": 13,
+      "out": "public/images/ch07/7b-ex2-6.png",
+      "rect": [0.778, 0.345, 0.135, 0.078],
+      "scale": 2.5
+    },
+    {
+      "page": 19,
+      "out": "public/images/ch07/7c-sit5.png",
+      "rect": [0.075, 0.098, 0.850, 0.208]
+    },
+    {
+      "page": 20,
+      "out": "public/images/ch07/7c-ex3-1.png",
+      "rect": [0.382, 0.720, 0.110, 0.095],
+      "scale": 2.5
+    },
+    {
+      "page": 20,
+      "out": "public/images/ch07/7c-ex3-2.png",
+      "rect": [0.365, 0.848, 0.115, 0.075],
+      "scale": 2.5
+    },
+    {
+      "page": 20,
+      "out": "public/images/ch07/7c-ex3-3.png",
+      "rect": [0.798, 0.715, 0.115, 0.095],
+      "scale": 2.5
+    },
+    {
+      "page": 20,
+      "out": "public/images/ch07/7c-ex3-4.png",
+      "rect": [0.795, 0.818, 0.120, 0.095],
+      "scale": 2.5
+    },
+    {
+      "page": 21,
+      "out": "public/images/ch07/7c-sit6.png",
+      "rect": [0.075, 0.098, 0.850, 0.208]
+    },
+    {
+      "page": 22,
+      "out": "public/images/ch07/7c-ex4-1.png",
+      "rect": [0.195, 0.080, 0.115, 0.082],
+      "scale": 2.5
+    },
+    {
+      "page": 22,
+      "out": "public/images/ch07/7c-ex4-2.png",
+      "rect": [0.675, 0.078, 0.175, 0.086],
+      "scale": 2.5
+    },
+    {
+      "page": 22,
+      "out": "public/images/ch07/7c-ex4-3.png",
+      "rect": [0.285, 0.220, 0.120, 0.076],
+      "scale": 2.5
+    },
+    {
+      "page": 22,
+      "out": "public/images/ch07/7c-ex4-4.png",
+      "rect": [0.735, 0.218, 0.105, 0.084],
+      "scale": 2.5
+    },
+    {
+      "page": 22,
+      "out": "public/images/ch07/7c-ex4-5.png",
+      "rect": [0.315, 0.365, 0.155, 0.074],
+      "scale": 2.5
+    },
+    {
+      "page": 22,
+      "out": "public/images/ch07/7c-ex4-6.png",
+      "rect": [0.760, 0.368, 0.135, 0.068],
+      "scale": 2.5
+    },
+    {
+      "page": 27,
+      "out": "public/images/ch07/7d-sit7.png",
+      "rect": [0.075, 0.098, 0.850, 0.208]
+    },
+    {
+      "page": 29,
+      "out": "public/images/ch07/7d-sit8.png",
+      "rect": [0.075, 0.280, 0.850, 0.212]
+    },
+    {
+      "page": 32,
+      "out": "public/images/ch07/7d-sit9.png",
+      "rect": [0.064, 0.460, 0.844, 0.214]
+    },
+    {
+      "page": 33,
+      "out": "public/images/ch07/7d-ex10-1.png",
+      "rect": [0.670, 0.425, 0.225, 0.098],
+      "scale": 2.5
+    },
+    {
+      "page": 33,
+      "out": "public/images/ch07/7d-ex10-2.png",
+      "rect": [0.580, 0.530, 0.365, 0.082],
+      "scale": 2.5
+    },
+    {
+      "page": 33,
+      "out": "public/images/ch07/7d-ex10-3.png",
+      "rect": [0.678, 0.620, 0.180, 0.092],
+      "scale": 2.5
+    },
+    {
+      "page": 33,
+      "out": "public/images/ch07/7d-ex10-4.png",
+      "rect": [0.635, 0.710, 0.110, 0.086],
+      "scale": 2.5
+    },
+    {
+      "page": 36,
+      "out": "public/images/ch07/kanji-ima.png",
+      "rect": [0.132, 0.152, 0.168, 0.112],
+      "scale": 2.5
+    },
+    {
+      "page": 36,
+      "out": "public/images/ch07/kanji-kai.png",
+      "rect": [0.132, 0.360, 0.168, 0.122],
+      "scale": 2.5
+    },
+    {
+      "page": 36,
+      "out": "public/images/ch07/kanji-gou.png",
+      "rect": [0.132, 0.578, 0.168, 0.122],
+      "scale": 2.5
+    },
+    {
+      "page": 37,
+      "out": "public/images/ch07/kanji-kuchi.png",
+      "rect": [0.150, 0.162, 0.160, 0.102],
+      "scale": 2.5
+    },
+    {
+      "page": 37,
+      "out": "public/images/ch07/kanji-naka.png",
+      "rect": [0.150, 0.365, 0.160, 0.122],
+      "scale": 2.5
+    },
+    {
+      "page": 37,
+      "out": "public/images/ch07/kanji-furui.png",
+      "rect": [0.150, 0.585, 0.165, 0.118],
+      "scale": 2.5
+    },
+    {
+      "page": 38,
+      "out": "public/images/ch07/kanji-ushi.png",
+      "rect": [0.132, 0.152, 0.168, 0.118],
+      "scale": 2.5
+    },
+    {
+      "page": 38,
+      "out": "public/images/ch07/kanji-mono.png",
+      "rect": [0.132, 0.362, 0.168, 0.120],
+      "scale": 2.5
+    },
+    {
+      "page": 39,
+      "out": "public/images/ch07/kanji-go.png",
+      "rect": [0.145, 0.150, 0.168, 0.122],
+      "scale": 2.5
+    },
+    {
+      "page": 39,
+      "out": "public/images/ch07/kanji-toshi.png",
+      "rect": [0.145, 0.355, 0.168, 0.115],
+      "scale": 2.5
+    },
+    {
+      "page": 39,
+      "out": "public/images/ch07/kanji-sei.png",
+      "rect": [0.145, 0.556, 0.168, 0.114],
+      "scale": 2.5
+    },
+    {
+      "page": 39,
+      "out": "public/images/ch07/kanji-ki.png",
+      "rect": [0.145, 0.778, 0.168, 0.124],
+      "scale": 2.5
+    },
+    {
+      "page": 40,
+      "out": "public/images/ch07/kanji-ko.png",
+      "rect": [0.132, 0.160, 0.168, 0.112],
+      "scale": 2.5
+    },
+    {
+      "page": 40,
+      "out": "public/images/ch07/kanji-ji.png",
+      "rect": [0.132, 0.366, 0.168, 0.120],
+      "scale": 2.5
+    },
+    {
+      "page": 40,
+      "out": "public/images/ch07/kanji-gaku.png",
+      "rect": [0.132, 0.582, 0.168, 0.120],
+      "scale": 2.5
+    },
+    {
+      "page": 42,
+      "out": "public/images/ch07/read3-eigakan.png",
+      "rect": [0.075, 0.312, 0.850, 0.642]
+    }
+  ]
+}

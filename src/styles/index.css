@@ -1,0 +1,168 @@
+@import "tailwindcss";
+
+:root {
+  /* Brand & Accent — Matcha Textbook Palette (WCAG AA >= 4.5:1) */
+  --color-brand-primary: #246a2c;
+  --color-brand-primary-hover: #1c5422;
+  --color-brand-primary-soft: #e8f3e9;
+  --color-brand-primary-border: #b7d9ba;
+  --color-brand-accent: #3b873e;
+
+  /* Surfaces & Borders — Warm Washi Paper */
+  --color-bg-canvas: #faf9f5;
+  --color-bg-surface: #ffffff;
+  --color-bg-subtle: #f3f1ea;
+  --color-bg-elevated: #ffffff;
+  --color-border-default: #dfdcd2;
+  --color-border-strong: #c3beb0;
+
+  /* Ink */
+  --color-ink-primary: #1c241e;
+  --color-ink-secondary: #4a564d;
+  --color-ink-muted: #626e65;
+  --color-ink-inverse: #ffffff;
+
+  /* Textbook Semantic Callouts & Feedback */
+  --color-grammar-bg: #fff8e7;
+  --color-grammar-border: #e6b84c;
+  --color-grammar-ink: #7a4f01;
+  --color-kanji-bg: #f4f7fa;
+  --color-kanji-border: #c7d6e5;
+  --color-success: #1e6f3d;
+  --color-success-bg: #eaf7ef;
+  --color-success-border: #9bd5b2;
+  --color-error: #b8292f;
+  --color-error-bg: #fdf0f0;
+  --color-error-border: #eab0b3;
+  --color-assist-bg: #eff4fb;
+  --color-assist-ink: #244f85;
+  --color-assist-border: #c2d5ee;
+  --color-pitch-line: #d32f2f;
+  --color-focus-ring: #246a2c;
+
+  /* Typography */
+  --font-ui: 'Be Vietnam Pro', 'Noto Sans JP', system-ui, -apple-system, sans-serif;
+  --font-ja: 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', 'Meiryo', sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Code', 'JetBrains Mono', monospace;
+
+  /* Radii & Shadows */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --shadow-sm: 0 1px 2px rgba(28, 36, 30, 0.05);
+  --shadow-md: 0 6px 20px rgba(28, 36, 30, 0.08);
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-ui);
+  background-color: var(--color-bg-canvas);
+  color: var(--color-ink-primary);
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+.font-ja {
+  font-family: var(--font-ja);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Global accessible focus ring */
+:where(button, a, input, textarea, select, [tabindex]):focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
+
+/* Furigana Ruby typography */
+.ja-ruby {
+  font-family: var(--font-ja);
+  line-height: 2.1;
+}
+
+.ja-ruby ruby {
+  ruby-position: over;
+  ruby-align: center;
+}
+
+.ja-ruby rt {
+  font-size: 0.58em;
+  font-weight: 500;
+  color: var(--color-ink-secondary);
+  letter-spacing: 0.01em;
+  user-select: none;
+}
+
+.ja-ruby--no-furigana {
+  line-height: 1.75;
+}
+
+.ja-ruby--no-furigana rt,
+.ja-ruby--no-furigana rp {
+  display: none;
+}
+
+/* NHK Pitch Accent overline + downstep hook */
+.pitch-accent {
+  display: inline-flex;
+  align-items: baseline;
+  font-family: var(--font-ja);
+  line-height: 1.45;
+  padding-top: 3px;
+  white-space: nowrap;
+}
+
+.pitch-seg {
+  position: relative;
+  display: inline-block;
+  padding-top: 2px;
+}
+
+.pitch-seg--high {
+  border-top: 2px solid var(--color-pitch-line);
+}
+
+.pitch-seg--drop {
+  padding-right: 2px;
+}
+
+.pitch-seg--drop::after {
+  content: '';
+  position: absolute;
+  top: -2px;
+  right: 0;
+  width: 2px;
+  height: 0.55em;
+  background-color: var(--color-pitch-line);
+}
+
+/* Masked meaning in Vocab study mode */
+.meaning-masked {
+  filter: blur(5px);
+  user-select: none;
+  transition: filter 160ms ease-out;
+}
+
+.meaning-masked:hover,
+.meaning-masked:focus-visible {
+  filter: blur(2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

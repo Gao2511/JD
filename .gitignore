@@ -1,0 +1,29 @@
+# Dependencies & build output
+node_modules/
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# Logs & OS junk
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Copyrighted source PDFs, downloaded audio, and extracted raster assets
+# (Regenerated locally via `npm run extract-assets` from sources/pdfs/)
+sources/
+public/audio/
+public/book-pages/
+public/images/
+
+# Local IDE user-specific state (keep shared IntelliJ project & runConfigs committed)
+.idea/workspace.xml
+.idea/usage.statistics.xml
+.idea/shelf/
+.idea/tasks.xml
+.idea/dictionaries/
+.idea/httpRequests/
+.idea/dataSources/
+.idea/dataSources.local.xml

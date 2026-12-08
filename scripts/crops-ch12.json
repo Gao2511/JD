@@ -1,0 +1,373 @@
+{
+  "pdf": "ch12",
+  "scale": 2.0,
+  "crops": [
+    {
+      "page": 3,
+      "out": "public/images/ch12/12a-sit1.png",
+      "rect": [0.076, 0.095, 0.848, 0.212]
+    },
+    {
+      "page": 4,
+      "out": "public/images/ch12/12a-sit2.png",
+      "rect": [0.076, 0.740, 0.848, 0.212]
+    },
+    {
+      "page": 6,
+      "out": "public/images/ch12/12a-ex3-1.png",
+      "rect": [0.085, 0.105, 0.365, 0.068],
+      "scale": 2.5
+    },
+    {
+      "page": 6,
+      "out": "public/images/ch12/12a-ex3-2.png",
+      "rect": [0.085, 0.205, 0.365, 0.072],
+      "scale": 2.5
+    },
+    {
+      "page": 6,
+      "out": "public/images/ch12/12a-ex3-3.png",
+      "rect": [0.085, 0.304, 0.365, 0.068],
+      "scale": 2.5
+    },
+    {
+      "page": 6,
+      "out": "public/images/ch12/12a-ex3-4.png",
+      "rect": [0.085, 0.398, 0.375, 0.068],
+      "scale": 2.5
+    },
+    {
+      "page": 7,
+      "out": "public/images/ch12/12a-sit3.png",
+      "rect": [0.076, 0.100, 0.848, 0.212]
+    },
+    {
+      "page": 8,
+      "out": "public/images/ch12/12a-ex6-1.png",
+      "rect": [0.640, 0.582, 0.215, 0.068],
+      "scale": 2.5
+    },
+    {
+      "page": 8,
+      "out": "public/images/ch12/12a-ex6-2.png",
+      "rect": [0.642, 0.660, 0.240, 0.068],
+      "scale": 2.5
+    },
+    {
+      "page": 8,
+      "out": "public/images/ch12/12a-ex6-3.png",
+      "rect": [0.625, 0.732, 0.270, 0.060],
+      "scale": 2.5
+    },
+    {
+      "page": 8,
+      "out": "public/images/ch12/12a-ex6-4.png",
+      "rect": [0.600, 0.805, 0.315, 0.062],
+      "scale": 2.5
+    },
+    {
+      "page": 8,
+      "out": "public/images/ch12/12a-ex6-5.png",
+      "rect": [0.635, 0.875, 0.245, 0.068],
+      "scale": 2.5
+    },
+    {
+      "page": 13,
+      "out": "public/images/ch12/12b-sit4.png",
+      "rect": [0.076, 0.100, 0.848, 0.212]
+    },
+    {
+      "page": 14,
+      "out": "public/images/ch12/12b-ex2-1.png",
+      "rect": [0.372, 0.404, 0.128, 0.072],
+      "scale": 2.5
+    },
+    {
+      "page": 14,
+      "out": "public/images/ch12/12b-ex2-2.png",
+      "rect": [0.380, 0.535, 0.120, 0.075],
+      "scale": 2.5
+    },
+    {
+      "page": 14,
+      "out": "public/images/ch12/12b-ex2-3.png",
+      "rect": [0.372, 0.680, 0.118, 0.065],
+      "scale": 2.5
+    },
+    {
+      "page": 14,
+      "out": "public/images/ch12/12b-ex2-4.png",
+      "rect": [0.365, 0.805, 0.125, 0.072],
+      "scale": 2.5
+    },
+    {
+      "page": 14,
+      "out": "public/images/ch12/12b-ex2-5.png",
+      "rect": [0.772, 0.414, 0.122, 0.062],
+      "scale": 2.5
+    },
+    {
+      "page": 14,
+      "out": "public/images/ch12/12b-ex2-6.png",
+      "rect": [0.785, 0.530, 0.115, 0.080],
+      "scale": 2.5
+    },
+    {
+      "page": 14,
+      "out": "public/images/ch12/12b-ex2-7.png",
+      "rect": [0.774, 0.684, 0.152, 0.062],
+      "scale": 2.5
+    },
+    {
+      "page": 14,
+      "out": "public/images/ch12/12b-ex2-8.png",
+      "rect": [0.778, 0.808, 0.148, 0.070],
+      "scale": 2.5
+    },
+    {
+      "page": 15,
+      "out": "public/images/ch12/12b-sit5.png",
+      "rect": [0.076, 0.098, 0.848, 0.212]
+    },
+    {
+      "page": 16,
+      "out": "public/images/ch12/12b-ex4-1.png",
+      "rect": [0.370, 0.175, 0.105, 0.050],
+      "scale": 2.5
+    },
+    {
+      "page": 16,
+      "out": "public/images/ch12/12b-ex4-2.png",
+      "rect": [0.350, 0.230, 0.130, 0.055],
+      "scale": 2.5
+    },
+    {
+      "page": 16,
+      "out": "public/images/ch12/12b-ex4-3.png",
+      "rect": [0.365, 0.285, 0.115, 0.058],
+      "scale": 2.5
+    },
+    {
+      "page": 16,
+      "out": "public/images/ch12/12b-ex4-4.png",
+      "rect": [0.370, 0.345, 0.075, 0.055],
+      "scale": 2.5
+    },
+    {
+      "page": 16,
+      "out": "public/images/ch12/12b-ex4-5.png",
+      "rect": [0.375, 0.402, 0.100, 0.060],
+      "scale": 2.5
+    },
+    {
+      "page": 16,
+      "out": "public/images/ch12/12b-ex4-6.png",
+      "rect": [0.795, 0.162, 0.085, 0.068],
+      "scale": 2.5
+    },
+    {
+      "page": 16,
+      "out": "public/images/ch12/12b-ex4-7.png",
+      "rect": [0.795, 0.232, 0.090, 0.052],
+      "scale": 2.5
+    },
+    {
+      "page": 16,
+      "out": "public/images/ch12/12b-ex4-8.png",
+      "rect": [0.798, 0.292, 0.095, 0.048],
+      "scale": 2.5
+    },
+    {
+      "page": 16,
+      "out": "public/images/ch12/12b-ex4-9.png",
+      "rect": [0.800, 0.345, 0.100, 0.060],
+      "scale": 2.5
+    },
+    {
+      "page": 16,
+      "out": "public/images/ch12/12b-sit6.png",
+      "rect": [0.076, 0.528, 0.848, 0.212]
+    },
+    {
+      "page": 22,
+      "out": "public/images/ch12/12c-sit7.png",
+      "rect": [0.076, 0.095, 0.848, 0.215]
+    },
+    {
+      "page": 23,
+      "out": "public/images/ch12/12c-ex1-1.png",
+      "rect": [0.360, 0.180, 0.105, 0.052],
+      "scale": 2.5
+    },
+    {
+      "page": 23,
+      "out": "public/images/ch12/12c-ex1-2.png",
+      "rect": [0.355, 0.235, 0.110, 0.050],
+      "scale": 2.5
+    },
+    {
+      "page": 23,
+      "out": "public/images/ch12/12c-ex1-3.png",
+      "rect": [0.380, 0.288, 0.070, 0.052],
+      "scale": 2.5
+    },
+    {
+      "page": 23,
+      "out": "public/images/ch12/12c-ex1-4.png",
+      "rect": [0.380, 0.343, 0.080, 0.054],
+      "scale": 2.5
+    },
+    {
+      "page": 23,
+      "out": "public/images/ch12/12c-ex1-5.png",
+      "rect": [0.378, 0.405, 0.075, 0.060],
+      "scale": 2.5
+    },
+    {
+      "page": 23,
+      "out": "public/images/ch12/12c-ex1-6.png",
+      "rect": [0.775, 0.185, 0.135, 0.050],
+      "scale": 2.5
+    },
+    {
+      "page": 23,
+      "out": "public/images/ch12/12c-ex1-7.png",
+      "rect": [0.785, 0.238, 0.095, 0.055],
+      "scale": 2.5
+    },
+    {
+      "page": 23,
+      "out": "public/images/ch12/12c-ex1-8.png",
+      "rect": [0.770, 0.292, 0.120, 0.068],
+      "scale": 2.5
+    },
+    {
+      "page": 23,
+      "out": "public/images/ch12/12c-ex1-9.png",
+      "rect": [0.770, 0.360, 0.130, 0.045],
+      "scale": 2.5
+    },
+    {
+      "page": 23,
+      "out": "public/images/ch12/12c-ex1-10.png",
+      "rect": [0.780, 0.405, 0.115, 0.065],
+      "scale": 2.5
+    },
+    {
+      "page": 23,
+      "out": "public/images/ch12/12c-ex2-1.png",
+      "rect": [0.640, 0.588, 0.075, 0.070],
+      "scale": 2.5
+    },
+    {
+      "page": 23,
+      "out": "public/images/ch12/12c-ex2-2.png",
+      "rect": [0.700, 0.655, 0.075, 0.070],
+      "scale": 2.5
+    },
+    {
+      "page": 23,
+      "out": "public/images/ch12/12c-ex2-3.png",
+      "rect": [0.642, 0.728, 0.065, 0.072],
+      "scale": 2.5
+    },
+    {
+      "page": 23,
+      "out": "public/images/ch12/12c-ex2-4.png",
+      "rect": [0.678, 0.805, 0.090, 0.072],
+      "scale": 2.5
+    },
+    {
+      "page": 23,
+      "out": "public/images/ch12/12c-ex2-5.png",
+      "rect": [0.638, 0.878, 0.065, 0.070],
+      "scale": 2.5
+    },
+    {
+      "page": 24,
+      "out": "public/images/ch12/12c-sit8.png",
+      "rect": [0.076, 0.098, 0.848, 0.212]
+    },
+    {
+      "page": 25,
+      "out": "public/images/ch12/12c-sit9.png",
+      "rect": [0.076, 0.554, 0.848, 0.210]
+    },
+    {
+      "page": 29,
+      "out": "public/images/ch12/kanji-ta.png",
+      "rect": [0.145, 0.162, 0.180, 0.100],
+      "scale": 2.5
+    },
+    {
+      "page": 29,
+      "out": "public/images/ch12/kanji-otoko.png",
+      "rect": [0.145, 0.365, 0.180, 0.115],
+      "scale": 2.5
+    },
+    {
+      "page": 29,
+      "out": "public/images/ch12/kanji-machi.png",
+      "rect": [0.145, 0.578, 0.180, 0.100],
+      "scale": 2.5
+    },
+    {
+      "page": 29,
+      "out": "public/images/ch12/kanji-sakana.png",
+      "rect": [0.145, 0.775, 0.180, 0.118],
+      "scale": 2.5
+    },
+    {
+      "page": 30,
+      "out": "public/images/ch12/kanji-onna.png",
+      "rect": [0.130, 0.158, 0.180, 0.108],
+      "scale": 2.5
+    },
+    {
+      "page": 30,
+      "out": "public/images/ch12/kanji-su.png",
+      "rect": [0.130, 0.372, 0.180, 0.112],
+      "scale": 2.5
+    },
+    {
+      "page": 30,
+      "out": "public/images/ch12/kanji-yasu.png",
+      "rect": [0.130, 0.592, 0.180, 0.112],
+      "scale": 2.5
+    },
+    {
+      "page": 31,
+      "out": "public/images/ch12/kanji-shi.png",
+      "rect": [0.140, 0.158, 0.185, 0.108],
+      "scale": 2.5
+    },
+    {
+      "page": 31,
+      "out": "public/images/ch12/kanji-uru.png",
+      "rect": [0.140, 0.368, 0.185, 0.115],
+      "scale": 2.5
+    },
+    {
+      "page": 31,
+      "out": "public/images/ch12/kanji-yomu.png",
+      "rect": [0.140, 0.588, 0.185, 0.112],
+      "scale": 2.5
+    },
+    {
+      "page": 32,
+      "out": "public/images/ch12/read1-yoga.png",
+      "rect": [0.595, 0.770, 0.305, 0.165]
+    },
+    {
+      "page": 33,
+      "out": "public/images/ch12/read2-jobs.png",
+      "rect": [0.075, 0.135, 0.858, 0.342]
+    },
+    {
+      "page": 36,
+      "out": "public/images/ch12/test5-5.png",
+      "rect": [0.805, 0.865, 0.120, 0.090],
+      "scale": 2.5
+    }
+  ]
+}

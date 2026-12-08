@@ -1,0 +1,982 @@
+{
+  "pdf": "ch06",
+  "scale": 2,
+  "crops": [
+    {
+      "page": 4,
+      "out": "public/images/ch06/6a-sit1.png",
+      "rect": [
+        0.08,
+        0.095,
+        0.84,
+        0.21
+      ]
+    },
+    {
+      "page": 8,
+      "out": "public/images/ch06/6a-sit2.png",
+      "rect": [
+        0.08,
+        0.108,
+        0.84,
+        0.21
+      ]
+    },
+    {
+      "page": 16,
+      "out": "public/images/ch06/6b-sit3.png",
+      "rect": [
+        0.08,
+        0.098,
+        0.84,
+        0.21
+      ]
+    },
+    {
+      "page": 17,
+      "out": "public/images/ch06/6b-sit4.png",
+      "rect": [
+        0.215,
+        0.42,
+        0.57,
+        0.21
+      ]
+    },
+    {
+      "page": 19,
+      "out": "public/images/ch06/6b-sit5.png",
+      "rect": [
+        0.08,
+        0.095,
+        0.84,
+        0.21
+      ]
+    },
+    {
+      "page": 26,
+      "out": "public/images/ch06/6c-sit6.png",
+      "rect": [
+        0.21,
+        0.092,
+        0.57,
+        0.21
+      ]
+    },
+    {
+      "page": 28,
+      "out": "public/images/ch06/6c-sit7.png",
+      "rect": [
+        0.08,
+        0.295,
+        0.84,
+        0.21
+      ]
+    },
+    {
+      "page": 31,
+      "out": "public/images/ch06/6c-sit8.png",
+      "rect": [
+        0.215,
+        0.098,
+        0.57,
+        0.208
+      ]
+    },
+    {
+      "page": 18,
+      "out": "public/images/ch06/6b-gp7-diagram.png",
+      "rect": [
+        0.12,
+        0.15,
+        0.77,
+        0.17
+      ]
+    },
+    {
+      "page": 19,
+      "out": "public/images/ch06/6b-gp8-diagram.png",
+      "rect": [
+        0.625,
+        0.44,
+        0.29,
+        0.175
+      ]
+    },
+    {
+      "page": 5,
+      "out": "public/images/ch06/6a-ex2-1.png",
+      "rect": [
+        0.385,
+        0.625,
+        0.11,
+        0.075
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 5,
+      "out": "public/images/ch06/6a-ex2-2.png",
+      "rect": [
+        0.385,
+        0.708,
+        0.11,
+        0.075
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 5,
+      "out": "public/images/ch06/6a-ex2-3.png",
+      "rect": [
+        0.81,
+        0.622,
+        0.105,
+        0.072
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 5,
+      "out": "public/images/ch06/6a-ex2-4.png",
+      "rect": [
+        0.78,
+        0.705,
+        0.135,
+        0.075
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 6,
+      "out": "public/images/ch06/6a-ex3-1.png",
+      "rect": [
+        0.375,
+        0.092,
+        0.11,
+        0.072
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 6,
+      "out": "public/images/ch06/6a-ex3-2.png",
+      "rect": [
+        0.36,
+        0.182,
+        0.115,
+        0.075
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 6,
+      "out": "public/images/ch06/6a-ex3-3.png",
+      "rect": [
+        0.365,
+        0.27,
+        0.125,
+        0.08
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 6,
+      "out": "public/images/ch06/6a-ex3-4.png",
+      "rect": [
+        0.365,
+        0.363,
+        0.155,
+        0.075
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 6,
+      "out": "public/images/ch06/6a-ex3-5.png",
+      "rect": [
+        0.815,
+        0.092,
+        0.095,
+        0.072
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 6,
+      "out": "public/images/ch06/6a-ex3-6.png",
+      "rect": [
+        0.82,
+        0.184,
+        0.095,
+        0.07
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 6,
+      "out": "public/images/ch06/6a-ex3-7.png",
+      "rect": [
+        0.82,
+        0.276,
+        0.095,
+        0.07
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 7,
+      "out": "public/images/ch06/6a-ex4-1.png",
+      "rect": [
+        0.39,
+        0.398,
+        0.105,
+        0.072
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 7,
+      "out": "public/images/ch06/6a-ex4-2.png",
+      "rect": [
+        0.395,
+        0.485,
+        0.105,
+        0.068
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 7,
+      "out": "public/images/ch06/6a-ex4-3.png",
+      "rect": [
+        0.83,
+        0.315,
+        0.085,
+        0.06
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 7,
+      "out": "public/images/ch06/6a-ex4-4.png",
+      "rect": [
+        0.815,
+        0.382,
+        0.095,
+        0.058
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 7,
+      "out": "public/images/ch06/6a-ex4-5.png",
+      "rect": [
+        0.83,
+        0.488,
+        0.09,
+        0.06
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 9,
+      "out": "public/images/ch06/6a-ex7-1.png",
+      "rect": [
+        0.67,
+        0.412,
+        0.155,
+        0.062
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 9,
+      "out": "public/images/ch06/6a-ex7-2.png",
+      "rect": [
+        0.675,
+        0.48,
+        0.115,
+        0.072
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 9,
+      "out": "public/images/ch06/6a-ex7-3.png",
+      "rect": [
+        0.675,
+        0.562,
+        0.17,
+        0.068
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 9,
+      "out": "public/images/ch06/6a-ex7-4.png",
+      "rect": [
+        0.675,
+        0.65,
+        0.115,
+        0.072
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 9,
+      "out": "public/images/ch06/6a-ex7-5.png",
+      "rect": [
+        0.67,
+        0.73,
+        0.14,
+        0.075
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 9,
+      "out": "public/images/ch06/6a-ex7-6.png",
+      "rect": [
+        0.685,
+        0.832,
+        0.165,
+        0.085
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 10,
+      "out": "public/images/ch06/6a-ex8-1.png",
+      "rect": [
+        0.72,
+        0.382,
+        0.16,
+        0.062
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 10,
+      "out": "public/images/ch06/6a-ex8-2.png",
+      "rect": [
+        0.73,
+        0.456,
+        0.16,
+        0.076
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 10,
+      "out": "public/images/ch06/6a-ex8-3.png",
+      "rect": [
+        0.735,
+        0.552,
+        0.105,
+        0.068
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 10,
+      "out": "public/images/ch06/6a-ex8-4.png",
+      "rect": [
+        0.72,
+        0.645,
+        0.12,
+        0.065
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 10,
+      "out": "public/images/ch06/6a-ex8-5.png",
+      "rect": [
+        0.72,
+        0.74,
+        0.155,
+        0.06
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 10,
+      "out": "public/images/ch06/6a-ex8-6.png",
+      "rect": [
+        0.718,
+        0.828,
+        0.15,
+        0.07
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 18,
+      "out": "public/images/ch06/6b-ex3-1.png",
+      "rect": [
+        0.752,
+        0.478,
+        0.135,
+        0.095
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 18,
+      "out": "public/images/ch06/6b-ex3-2.png",
+      "rect": [
+        0.752,
+        0.573,
+        0.145,
+        0.08
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 18,
+      "out": "public/images/ch06/6b-ex3-3.png",
+      "rect": [
+        0.755,
+        0.652,
+        0.145,
+        0.055
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 18,
+      "out": "public/images/ch06/6b-ex3-4.png",
+      "rect": [
+        0.752,
+        0.718,
+        0.15,
+        0.075
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 20,
+      "out": "public/images/ch06/6b-ex5-1.png",
+      "rect": [
+        0.735,
+        0.125,
+        0.15,
+        0.105
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 20,
+      "out": "public/images/ch06/6b-ex5-2.png",
+      "rect": [
+        0.732,
+        0.252,
+        0.18,
+        0.075
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 20,
+      "out": "public/images/ch06/6b-ex5-3.png",
+      "rect": [
+        0.722,
+        0.352,
+        0.19,
+        0.08
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 20,
+      "out": "public/images/ch06/6b-ex5-4.png",
+      "rect": [
+        0.745,
+        0.538,
+        0.155,
+        0.065
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 26,
+      "out": "public/images/ch06/6c-ex1-1.png",
+      "rect": [
+        0.39,
+        0.692,
+        0.085,
+        0.055
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 26,
+      "out": "public/images/ch06/6c-ex1-2.png",
+      "rect": [
+        0.38,
+        0.752,
+        0.11,
+        0.068
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 26,
+      "out": "public/images/ch06/6c-ex1-3.png",
+      "rect": [
+        0.402,
+        0.82,
+        0.065,
+        0.06
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 26,
+      "out": "public/images/ch06/6c-ex1-4.png",
+      "rect": [
+        0.8,
+        0.628,
+        0.11,
+        0.05
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 26,
+      "out": "public/images/ch06/6c-ex1-5.png",
+      "rect": [
+        0.815,
+        0.685,
+        0.08,
+        0.06
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 26,
+      "out": "public/images/ch06/6c-ex1-6.png",
+      "rect": [
+        0.82,
+        0.75,
+        0.08,
+        0.058
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 26,
+      "out": "public/images/ch06/6c-ex1-7.png",
+      "rect": [
+        0.815,
+        0.815,
+        0.09,
+        0.068
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 27,
+      "out": "public/images/ch06/6c-ex2-1.png",
+      "rect": [
+        0.385,
+        0.195,
+        0.07,
+        0.075
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 27,
+      "out": "public/images/ch06/6c-ex2-2.png",
+      "rect": [
+        0.36,
+        0.28,
+        0.115,
+        0.048
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 27,
+      "out": "public/images/ch06/6c-ex2-3.png",
+      "rect": [
+        0.37,
+        0.332,
+        0.115,
+        0.065
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 27,
+      "out": "public/images/ch06/6c-ex2-4.png",
+      "rect": [
+        0.382,
+        0.408,
+        0.09,
+        0.07
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 27,
+      "out": "public/images/ch06/6c-ex2-5.png",
+      "rect": [
+        0.37,
+        0.492,
+        0.118,
+        0.078
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 27,
+      "out": "public/images/ch06/6c-ex2-6.png",
+      "rect": [
+        0.815,
+        0.198,
+        0.095,
+        0.06
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 27,
+      "out": "public/images/ch06/6c-ex2-7.png",
+      "rect": [
+        0.815,
+        0.268,
+        0.095,
+        0.06
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 27,
+      "out": "public/images/ch06/6c-ex2-8.png",
+      "rect": [
+        0.768,
+        0.345,
+        0.142,
+        0.058
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 27,
+      "out": "public/images/ch06/6c-ex2-9.png",
+      "rect": [
+        0.785,
+        0.408,
+        0.12,
+        0.08
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 29,
+      "out": "public/images/ch06/6c-ex4-1.png",
+      "rect": [
+        0.355,
+        0.172,
+        0.08,
+        0.065
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 29,
+      "out": "public/images/ch06/6c-ex4-2.png",
+      "rect": [
+        0.355,
+        0.252,
+        0.105,
+        0.075
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 29,
+      "out": "public/images/ch06/6c-ex4-3.png",
+      "rect": [
+        0.36,
+        0.352,
+        0.105,
+        0.06
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 29,
+      "out": "public/images/ch06/6c-ex4-4.png",
+      "rect": [
+        0.782,
+        0.16,
+        0.1,
+        0.085
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 29,
+      "out": "public/images/ch06/6c-ex4-5.png",
+      "rect": [
+        0.77,
+        0.28,
+        0.135,
+        0.055
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 31,
+      "out": "public/images/ch06/6c-ex8-1.png",
+      "rect": [
+        0.7,
+        0.838,
+        0.175,
+        0.11
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 32,
+      "out": "public/images/ch06/6c-ex8-2.png",
+      "rect": [
+        0.695,
+        0.072,
+        0.16,
+        0.09
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 32,
+      "out": "public/images/ch06/6c-ex8-3.png",
+      "rect": [
+        0.68,
+        0.168,
+        0.23,
+        0.118
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 32,
+      "out": "public/images/ch06/6c-ex8-4.png",
+      "rect": [
+        0.65,
+        0.292,
+        0.19,
+        0.088
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 32,
+      "out": "public/images/ch06/6c-ex8-5.png",
+      "rect": [
+        0.672,
+        0.398,
+        0.19,
+        0.08
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 32,
+      "out": "public/images/ch06/6c-ex8-6.png",
+      "rect": [
+        0.675,
+        0.48,
+        0.205,
+        0.09
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 35,
+      "out": "public/images/ch06/kanji-kin.png",
+      "rect": [
+        0.11,
+        0.155,
+        0.23,
+        0.118
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 35,
+      "out": "public/images/ch06/kanji-gin.png",
+      "rect": [
+        0.11,
+        0.37,
+        0.23,
+        0.115
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 35,
+      "out": "public/images/ch06/kanji-ikou.png",
+      "rect": [
+        0.11,
+        0.58,
+        0.23,
+        0.115
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 36,
+      "out": "public/images/ch06/kanji-han.png",
+      "rect": [
+        0.11,
+        0.155,
+        0.23,
+        0.118
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 36,
+      "out": "public/images/ch06/kanji-kome.png",
+      "rect": [
+        0.11,
+        0.365,
+        0.23,
+        0.118
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 36,
+      "out": "public/images/ch06/kanji-kuru.png",
+      "rect": [
+        0.11,
+        0.585,
+        0.23,
+        0.115
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 37,
+      "out": "public/images/ch06/kanji-mae.png",
+      "rect": [
+        0.11,
+        0.155,
+        0.23,
+        0.118
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 37,
+      "out": "public/images/ch06/kanji-kaeru.png",
+      "rect": [
+        0.11,
+        0.365,
+        0.23,
+        0.118
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 38,
+      "out": "public/images/ch06/kanji-yoi.png",
+      "rect": [
+        0.11,
+        0.155,
+        0.23,
+        0.118
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 38,
+      "out": "public/images/ch06/kanji-shoku.png",
+      "rect": [
+        0.11,
+        0.365,
+        0.23,
+        0.118
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 38,
+      "out": "public/images/ch06/kanji-nomu.png",
+      "rect": [
+        0.11,
+        0.574,
+        0.23,
+        0.114
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 38,
+      "out": "public/images/ch06/kanji-han2.png",
+      "rect": [
+        0.11,
+        0.78,
+        0.23,
+        0.118
+      ],
+      "scale": 2.5
+    },
+    {
+      "page": 40,
+      "out": "public/images/ch06/read3-schedule.png",
+      "rect": [
+        0.2,
+        0.228,
+        0.595,
+        0.285
+      ]
+    },
+    {
+      "page": 40,
+      "out": "public/images/ch06/read3-a.png",
+      "rect": [
+        0.13,
+        0.705,
+        0.225,
+        0.165
+      ]
+    },
+    {
+      "page": 40,
+      "out": "public/images/ch06/read3-b.png",
+      "rect": [
+        0.368,
+        0.705,
+        0.225,
+        0.165
+      ]
+    },
+    {
+      "page": 40,
+      "out": "public/images/ch06/read3-c.png",
+      "rect": [
+        0.6,
+        0.705,
+        0.225,
+        0.165
+      ]
+    },
+    {
+      "page": 42,
+      "out": "public/images/ch06/test1-q8.png",
+      "rect": [
+        0.752,
+        0.27,
+        0.15,
+        0.045
+      ],
+      "scale": 2.5
+    }
+  ]
+}
